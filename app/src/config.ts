@@ -1,7 +1,11 @@
 // AlphaProof dashboard config.
 // Env (Vite): VITE_CONTRACT, VITE_RPC_URL, VITE_BASESCAN
+//
+// Default points at the live seeded Base Sepolia demo contract so the hosted
+// build works out of the box. Override via env for your own deployment.
+const DEFAULT_CONTRACT = '0x893499bb207abBc034C147141031059999101f0b';
 
-const CONTRACT = (import.meta.env.VITE_CONTRACT || '').trim();
+const CONTRACT = (import.meta.env.VITE_CONTRACT || DEFAULT_CONTRACT).trim();
 const RPC = (import.meta.env.VITE_RPC_URL || 'https://sepolia.base.org').trim();
 const BASESCAN = (import.meta.env.VITE_BASESCAN || 'https://sepolia.basescan.org').replace(/\/$/, '');
 
