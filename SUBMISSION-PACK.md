@@ -2,6 +2,14 @@ SUBMISSION PACK — AlphaProof (Agentic Stock Finance)
 STATUS: DRAFT — nothing posted/submitted. Owner approval required.
 Base Stocks Maxxing · deadline Dec 12, 2026 11:59 PM UTC · needs public X post tagging @buildonbase + official form.
 
+LIVE LINKS (ready)
+- App (live, reads on-chain): https://rahaman786mys.github.io/alphaproof/
+- Repo: https://github.com/rahaman786mys/alphaproof
+- Contract (Base Sepolia, seeded demo): 0x893499bb207abBc034C147141031059999101f0b
+  https://sepolia.basescan.org/address/0x893499bb207abBc034C147141031059999101f0b
+- Seeded on-chain state: 4 signals, 3 settled (2 correct / 1 wrong, 66.66% accuracy), 1 hidden purchasable (MSFT) with buyer escrow; agent earned 0.0001 ETH.
+- Note: this deployed demo uses MockPyth for deterministic on-chain seeding on Sepolia (real Pyth equity feeds are not available on Base Sepolia). The real-oracle path is ready: `scripts/deploy.js` deploys against Base PythCore (Base mainnet/Sepolia config), and `agent/daemon.cjs` commits only on live Hermes prices.
+
 ============================================================
 PITCH (one line)
 ============================================================
@@ -32,9 +40,9 @@ bond is slashed. After the horizon anyone settles it against Pyth.
 
 Screenshots can be faked. Commitments can't.
 
-Live demo: [OWNER: app URL]
-Contract: [OWNER: BaseScan URL]
-Repo: [OWNER: GitHub URL]
+Live demo: https://rahaman786mys.github.io/alphaproof/
+Contract: https://sepolia.basescan.org/address/0x893499bb207abBc034C147141031059999101f0b
+Repo: https://github.com/rahaman786mys/alphaproof
 
 #Base #StocksMaxxing
 
@@ -71,11 +79,11 @@ Pyth directly, writing outcome and pnlBps — the agent cannot settle itself int
 earnings are computed on-chain and exposed through a live feed and leaderboard. Includes an autonomous
 reference daemon (Pyth watch → commit → reveal → settle) that refuses to commit on simulated data, and a
 full test suite (11 passing) plus a narrated end-to-end demo.
-Demo link: [OWNER: app URL]
-Repo: [OWNER: GitHub URL]
-Contract: [OWNER: BaseScan URL]
-Video: [OWNER: Loom URL]
-X post: [OWNER: X URL — must tag @buildonbase]
+Demo link: https://rahaman786mys.github.io/alphaproof/
+Repo: https://github.com/rahaman786mys/alphaproof
+Contract: https://sepolia.basescan.org/address/0x893499bb207abBc034C147141031059999101f0b
+Video: [OWNER: record Loom per script below]
+X post: [OWNER: post the X draft above tagging @buildonbase, then paste URL]
 
 ============================================================
 BEFORE SUBMITTING (owner checklist)
